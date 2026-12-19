@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CipherLab - Information Security Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+
+  <header>
+    <h1><span class="lock">🔐</span> Cipher<span class="grad">Lab</span></h1>
+    <p class="tagline">Learn, encrypt and decrypt with classic ciphers</p>
+    <nav id="tabs"></nav>
+  </header>
+
+  <main>
+    <section class="card" id="tool">
+      <h2 id="cipher-title">Caesar Cipher</h2>
+
+      <label for="input">Message</label>
+      <textarea id="input" rows="4" placeholder="Type your text here..."></textarea>
+
+      <div id="key-area"></div>
+
+      <div class="buttons">
+        <button id="encrypt-btn" class="primary">🔒 Encrypt</button>
+        <button id="decrypt-btn" class="secondary">🔓 Decrypt</button>
+        <button id="clear-btn" class="ghost">Clear</button>
+      </div>
+
+      <label for="output">Result</label>
+      <textarea id="output" rows="4" readonly></textarea>
+      <button id="copy-btn" class="ghost small">📋 Copy result</button>
+    </section>
+
+    <section class="card" id="theory"></section>
+  </main>
+
+  <footer>Information Security Project • Built with HTML, CSS and JavaScript</footer>
+
+  <script src="ciphers/caesar.js"></script>
+  <script src="ciphers/shift.js"></script>
+  <script src="ciphers/rot13.js"></script>
+  <script src="ciphers/vigenere.js"></script>
+  <script src="ciphers/playfair.js"></script>
+  <script src="ciphers/railfence.js"></script>
+  <script src="ciphers/hill.js"></script>
+  <script src="ciphers/xor.js"></script>
+  <script src="ciphers/vernam.js"></script>
+  <script src="ciphers/runningkey.js"></script>
+  <script src="theory.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
